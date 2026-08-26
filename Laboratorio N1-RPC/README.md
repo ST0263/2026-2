@@ -219,6 +219,8 @@ Ahora proceda a instalar python3 así como actualizad pip:
 Instale las librerias requeridas para gRPC:
 
 ```sh
+$ python3 -m venv .venv
+$ source .venv/bin/activate
 $ python3 -m pip install grpcio
 $ python3 -m pip install grpcio-tools
 ```
@@ -226,7 +228,7 @@ $ python3 -m pip install grpcio-tools
 Ahora, se clona el repositorio donde está el código:
 
 ```sh
-$ git clone https://github.com/ST0263/st0263-2023-1.git 
+$ git clone https://github.com/ST0263/2026-2/tree/main/Laboratorio%20N1-RPC
 ```
 
 Particularmente, para el caso de python, se hace necesario generar las interfaces a partir de la deinifición del archivo "Service.proto" y a diferencia de node.js, esto no se hace en tiempo de ejecución. Para esto, se hace necesario estar en el directorio "src" de la carpeta "PaymentService" y ejecutar el siguiente comando:
